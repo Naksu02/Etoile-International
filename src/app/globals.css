@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  @apply bg-background text-foreground scroll-smooth antialiased;
+}
+
+body {
+  font-family: theme("fontFamily.sans");
+}
+
+::selection {
+  background-color: rgba(189, 162, 122, 0.3);
+}
+
+.luxury-gradient {
+  background: radial-gradient(circle at top left, #1d1a16, transparent 55%),
+    radial-gradient(circle at bottom right, #15191c, transparent 55%),
+    #0f0f0f;
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-padding {
+  @apply py-16 sm:py-20 lg:py-24;
+}
+
+.card-elevated {
+  @apply rounded-2xl border border-border/60 bg-card/80 shadow-soft-gold backdrop-blur;
+}
+
+.gold-text {
+  @apply text-accent;
+}
+
+.gold-border {
+  @apply border-accent/60;
+}
+
+.nav-blur {
+  backdrop-filter: blur(18px);
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 10, 10, 0.98),
+    rgba(10, 10, 10, 0.92)
+  );
+}
+
+.gold-divider {
+  @apply h-px w-12 rounded-full bg-gradient-to-r from-accent/10 via-accent/70 to-accent/10;
+}
+
+.map-placeholder {
+  background: radial-gradient(circle at top, #222 0, #111 55%);
+}
+
